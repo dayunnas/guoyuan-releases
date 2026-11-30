@@ -30,16 +30,16 @@
   },
   "beta": {
     "windows": {
-      "version": "1.0.72",
+      "version": "1.0.73",
       "url": "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
       "urls": [
         "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
         "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
       ],
       "name": "guoyuan-windows-beta.exe",
-      "size": 69079472,
-      "sha256": "d290df25a622ac9e40e9b8e1fba1bdb96e231f73cc3836b343cf7cf6e72d3023",
-      "notes": "红果取流改用 App 网关 v5 签名：全剧分集（不再只有前 5 集）+ 最高 1080p；设备匿名自动注册，无需登录。测试重点：找部长剧直接跳中后段集数播放。"
+      "size": 69070264,
+      "sha256": "dc23b84927783c3e36ff3e0d94bba160fc47903817e6cf8a4d2974b9006e735d",
+      "notes": "多源版（真果鉴）修正包：红果取流改用 App 网关 v5 签名，全剧分集 + 最高 1080p，设备自动匿名注册。上一版 1.0.72 误发成单源红果鉴，请以本版为准。"
     }
   }
 }
