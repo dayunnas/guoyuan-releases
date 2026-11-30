@@ -27,5 +27,19 @@
     "size": 69050300,
     "sha256": "d732456c7448ba88aee148fb128eabdb31cc3e5a8e3f7a8faa676564f1280426",
     "notes": "真果鉴（全果源）正式版：红果 App 取流签名器 x-medusa 自研完成，修复「部分集无法播放」，整剧每集均可取 1080p。"
+  },
+  "beta": {
+    "windows": {
+      "version": "1.0.72",
+      "url": "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
+      "urls": [
+        "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
+        "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
+      ],
+      "name": "guoyuan-windows-beta.exe",
+      "size": 69079472,
+      "sha256": "d290df25a622ac9e40e9b8e1fba1bdb96e231f73cc3836b343cf7cf6e72d3023",
+      "notes": "红果取流改用 App 网关 v5 签名：全剧分集（不再只有前 5 集）+ 最高 1080p；设备匿名自动注册，无需登录。测试重点：找部长剧直接跳中后段集数播放。"
+    }
   }
 }
