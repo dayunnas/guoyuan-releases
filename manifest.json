@@ -16,30 +16,16 @@
     "notes": "真果鉴（全果源）正式版：红果取流改用 App 网关 v5 签名，整剧每集均可取，画质最高 1080p；首次播放自动匿名注册设备，无需登录。"
   },
   "windows": {
-    "version": "1.0.73",
-    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.73/guoyuan-windows.exe",
+    "version": "1.0.74",
+    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.74/guoyuan-windows.exe",
     "urls": [
-      "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.73/guoyuan-windows.exe",
+      "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.74/guoyuan-windows.exe",
       "https://update.kshao.com/releases/guoyuan-windows.exe",
       "https://update.851224.xyz:8443/releases/guoyuan-windows.exe"
     ],
-    "name": "大王果园-1.0.73-windows-x64-setup.exe",
-    "size": 69070264,
-    "sha256": "dc23b84927783c3e36ff3e0d94bba160fc47903817e6cf8a4d2974b9006e735d",
-    "notes": "真果鉴（全果源）正式版：红果取流改用 App 网关 v5 签名，整剧每集均可取，画质最高 1080p；首次播放自动匿名注册设备，无需登录。"
-  },
-  "beta": {
-    "windows": {
-      "version": "1.0.74",
-      "url": "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
-      "urls": [
-        "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
-        "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
-      ],
-      "name": "guoyuan-windows-beta.exe",
-      "size": 69082813,
-      "sha256": "70904b9e145553513a029ae685519b0233f8892717793d0db1ae1f64d4f7ffb7",
-      "notes": ""
-    }
+    "name": "大王果园-1.0.74-windows-x64-setup.exe",
+    "size": 69082813,
+    "sha256": "70904b9e145553513a029ae685519b0233f8892717793d0db1ae1f64d4f7ffb7",
+    "notes": "黄果站源改走站点 JSON 接口（分类/榜单/详情/取流/搜索），整剧分集与 1080p 取流恢复；红果 App 网关 v5 签名保持。"
   }
 }
