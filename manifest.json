@@ -1,7 +1,7 @@
 {
   "version": "1.0.75",
-  "build": 4198,
-  "notes": "修复：设置里的「抢先体验新版本」开关无法保存（新增设置未加入本地配置白名单，报的是存储错误但实际与磁盘无关）。",
+  "build": 4203,
+  "notes": "红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集（如第5集）恢复 1080p；下线已失效的备用中转。",
   "android": {
     "version": "1.0.75",
     "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.75/guoyuan-android.apk",
