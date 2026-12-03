@@ -1,7 +1,7 @@
 {
   "version": "1.0.78",
-  "build": 4204,
-  "notes": "真果鉴·全站源。红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集（如第5集）恢复 1080p；下线已失效的备用中转。",
+  "build": 4206,
+  "notes": "红果取流修复：V5 签名 field21 由 312 改为 369（站方 12-03 换轴），video_tab 恢复返回播放模型，此前「暂时无法播放」的分集全部恢复 1080p；画像同步升到 7.4.7.32，medusa flags 归零。",
   "android": {
     "version": "1.0.78",
     "url": "https://update.kshao.com/releases/guoyuan-android.apk",
