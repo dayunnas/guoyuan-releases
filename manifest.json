@@ -17,8 +17,9 @@
   },
   "windows": {
     "version": "1.0.75",
-    "url": "https://update.kshao.com/releases/guoyuan-windows.exe",
+    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/win-v1.0.75/guoyuan-windows.exe",
     "urls": [
+      "https://github.com/dayunnas/guoyuan-releases/releases/download/win-v1.0.75/guoyuan-windows.exe",
       "https://update.kshao.com/releases/guoyuan-windows.exe",
       "https://update.851224.xyz:8443/releases/guoyuan-windows.exe"
     ],
