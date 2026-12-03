@@ -1,19 +1,19 @@
 {
-  "version": "1.0.75",
+  "version": "1.0.76",
   "build": 4203,
   "notes": "红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集（如第5集）恢复 1080p；下线已失效的备用中转。",
   "android": {
-    "version": "1.0.75",
-    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.75/guoyuan-android.apk",
+    "version": "1.0.76",
+    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.76/guoyuan-android.apk",
     "urls": [
-      "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.75/guoyuan-android.apk",
+      "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.76/guoyuan-android.apk",
       "https://update.kshao.com/releases/guoyuan-android.apk",
       "https://update.851224.xyz:8443/releases/guoyuan-android.apk"
     ],
-    "name": "hongguojian-1.0.75+2203-arm64-v8a.apk",
-    "size": 35977406,
-    "sha256": "27bcaa7d5e4dad8a85aea2a7e0f85a8a8799a3868f63f2e3b4208db10e24193c",
-    "notes": "红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集（如第5集）恢复 1080p；下线已失效的备用中转。"
+    "name": "zhenguojian-1.0.76+2204-arm64-v8a.apk",
+    "size": 35977078,
+    "sha256": "a8e8b0cd8e1f1469ffa0b0fa8f8a86017223fe631d5bbc5eea5d904817be25fd",
+    "notes": "真果鉴·全站源。红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集（如第5集）恢复 1080p；下线已失效的备用中转。"
   },
   "windows": {
     "version": "1.0.75",
@@ -29,18 +29,6 @@
     "notes": "红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集恢复 1080p；下线已失效的备用中转。"
   },
   "beta": {
-    "android": {
-      "version": "1.0.76",
-      "url": "https://update.kshao.com/releases/guoyuan-android-beta.apk",
-      "urls": [
-        "https://update.kshao.com/releases/guoyuan-android-beta.apk",
-        "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
-      ],
-      "name": "guoyuan-android-beta.apk",
-      "size": 35977078,
-      "sha256": "a8e8b0cd8e1f1469ffa0b0fa8f8a86017223fe631d5bbc5eea5d904817be25fd",
-      "notes": "（真果鉴·全站源）红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集恢复 1080p；下线已失效的备用中转。"
-    },
     "windows": {
       "version": "1.0.76",
       "url": "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
