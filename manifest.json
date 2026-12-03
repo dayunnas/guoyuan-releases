@@ -1,7 +1,7 @@
 {
   "version": "1.0.76",
-  "build": 4203,
-  "notes": "红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集（如第5集）恢复 1080p；下线已失效的备用中转。",
+  "build": 4204,
+  "notes": "真果鉴·全站源。红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集（如第5集）恢复 1080p；下线已失效的备用中转。",
   "android": {
     "version": "1.0.76",
     "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.76/guoyuan-android.apk",
