@@ -16,30 +16,16 @@
     "notes": "真果鉴·全站源。红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集（如第5集）恢复 1080p；下线已失效的备用中转。"
   },
   "windows": {
-    "version": "1.0.75",
-    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/win-v1.0.75/guoyuan-windows.exe",
+    "version": "1.0.76",
+    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/win-v1.0.76/guoyuan-windows.exe",
     "urls": [
-      "https://github.com/dayunnas/guoyuan-releases/releases/download/win-v1.0.75/guoyuan-windows.exe",
+      "https://github.com/dayunnas/guoyuan-releases/releases/download/win-v1.0.76/guoyuan-windows.exe",
       "https://update.kshao.com/releases/guoyuan-windows.exe",
       "https://update.851224.xyz:8443/releases/guoyuan-windows.exe"
     ],
-    "name": "大王果园-1.0.75-windows-x64-setup.exe",
-    "size": 69086959,
-    "sha256": "3ca34c7713f1ab41aa2556b4bcabfc3ac279e4850b2ffbe2c1f8fcba210b7018",
-    "notes": "红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集恢复 1080p；下线已失效的备用中转。"
-  },
-  "beta": {
-    "windows": {
-      "version": "1.0.76",
-      "url": "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
-      "urls": [
-        "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
-        "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
-      ],
-      "name": "guoyuan-windows-beta.exe",
-      "size": 69087614,
-      "sha256": "c6d149728722e931874fd02ef7a4031e5f07198079dc3765835f877d9cbe98bd",
-      "notes": "（真果鉴·全站源）红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集恢复 1080p；下线已失效的备用中转。"
-    }
+    "name": "大王果园-1.0.76-windows-x64-setup.exe",
+    "size": 69087614,
+    "sha256": "c6d149728722e931874fd02ef7a4031e5f07198079dc3765835f877d9cbe98bd",
+    "notes": "真果鉴·全站源。红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集恢复 1080p；下线已失效的备用中转。"
   }
 }
