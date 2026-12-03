@@ -27,5 +27,19 @@
     "size": 69087614,
     "sha256": "c6d149728722e931874fd02ef7a4031e5f07198079dc3765835f877d9cbe98bd",
     "notes": "真果鉴·全站源。红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集恢复 1080p；下线已失效的备用中转。"
+  },
+  "beta": {
+    "android": {
+      "version": "1.0.77",
+      "url": "https://update.kshao.com/releases/guoyuan-android-beta.apk",
+      "urls": [
+        "https://update.kshao.com/releases/guoyuan-android-beta.apk",
+        "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
+      ],
+      "name": "guoyuan-android-beta.apk",
+      "size": 35979338,
+      "sha256": "d6c5fabbbf0010918805647d52e7e1e5aa7126dc92e0b3a4674846466630a843",
+      "notes": "诊断版：红果取流失败时把「是否已自动换身份、换成哪台、HTTP 状态、出口 IP」写进报错，用于定位手机端空正文是身份问题还是网络/IP 被区别对待。"
+    }
   }
 }
