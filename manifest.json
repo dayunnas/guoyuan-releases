@@ -40,6 +40,18 @@
       "size": 35977078,
       "sha256": "a8e8b0cd8e1f1469ffa0b0fa8f8a86017223fe631d5bbc5eea5d904817be25fd",
       "notes": "（真果鉴·全站源）红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集恢复 1080p；下线已失效的备用中转。"
+    },
+    "windows": {
+      "version": "1.0.76",
+      "url": "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
+      "urls": [
+        "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
+        "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
+      ],
+      "name": "guoyuan-windows-beta.exe",
+      "size": 69087614,
+      "sha256": "c6d149728722e931874fd02ef7a4031e5f07198079dc3765835f877d9cbe98bd",
+      "notes": "（真果鉴·全站源）红果源修复：设备身份被站方作废后自动重新注册并重试，此前「暂时无法播放」的分集恢复 1080p；下线已失效的备用中转。"
     }
   }
 }
