@@ -1,18 +1,18 @@
 {
-  "version": "1.0.78",
+  "version": "1.0.79",
   "build": 4206,
   "notes": "红果取流修复：V5 签名 field21 由 312 改为 369（站方 12-03 换轴），video_tab 恢复返回播放模型，此前「暂时无法播放」的分集全部恢复 1080p；画像同步升到 7.4.7.32，medusa flags 归零。",
   "android": {
-    "version": "1.0.78",
+    "version": "1.0.79",
     "url": "https://update.kshao.com/releases/guoyuan-android.apk",
     "urls": [
       "https://update.kshao.com/releases/guoyuan-android.apk",
       "https://update.851224.xyz:8443/releases/guoyuan-android.apk"
     ],
-    "name": "zhenguojian-1.0.78+2206-arm64-v8a.apk",
-    "size": 35980682,
-    "sha256": "f36c6d3036bf7eda16dd1fd275c0a5b1308da9b2da006b54578caee3b274b8bd",
-    "notes": "红果取流修复：V5 签名 field21 由 312 改为 369（站方 12-03 换轴），video_tab 恢复返回播放模型，全部集数恢复 1080p；画像同步升到 7.4.7.32，medusa flags 归零。"
+    "name": "zhenguojian-1.0.79+2207-arm64-v8a.apk",
+    "size": 35980894,
+    "sha256": "7baa11e776a913d92f9764bf92bcd3cca01785626d39de328db6a73b8339cb80",
+    "notes": "红果抗改版增强：无本机可播档位时按 codec_type 协商重取；single 请求体失败自动回退扁平体；播放失败文案改为先给可操作建议再列技术细节。"
   },
   "windows": {
     "version": "1.0.78",
@@ -25,19 +25,5 @@
     "size": 69094599,
     "sha256": "87a86b6eff4a49f46aff38247b9e14372c4d84944f2793467552047f3b5f49bb",
     "notes": "红果取流修复：V5 签名 field21 由 312 改为 369（站方 12-03 换轴），video_tab 恢复返回播放模型，全部集数恢复 1080p；画像同步升到 7.4.7.32，medusa flags 归零。"
-  },
-  "beta": {
-    "android": {
-      "version": "1.0.79",
-      "url": "https://update.kshao.com/releases/guoyuan-android-beta.apk",
-      "urls": [
-        "https://update.kshao.com/releases/guoyuan-android-beta.apk",
-        "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
-      ],
-      "name": "guoyuan-android-beta.apk",
-      "size": 35980894,
-      "sha256": "7baa11e776a913d92f9764bf92bcd3cca01785626d39de328db6a73b8339cb80",
-      "notes": "红果抗改版增强：无本机可播档位时按 codec_type 协商重取；single 请求体失败自动回退扁平体；播放失败文案改为先给可操作建议再列技术细节。"
-    }
   }
 }
