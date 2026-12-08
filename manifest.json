@@ -1,18 +1,19 @@
 {
-  "version": "1.0.79",
+  "version": "1.0.82",
   "build": 4207,
   "notes": "红果抗改版增强：无本机可播档位时按 codec_type 协商重取；single 请求体失败自动回退扁平体；播放失败文案改为先给可操作建议再列技术细节。",
   "android": {
-    "version": "1.0.79",
-    "url": "https://update.kshao.com/releases/guoyuan-android.apk",
+    "version": "1.0.82",
+    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.82/guoyuan-android.apk",
     "urls": [
+      "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.82/guoyuan-android.apk",
       "https://update.kshao.com/releases/guoyuan-android.apk",
       "https://update.851224.xyz:8443/releases/guoyuan-android.apk"
     ],
-    "name": "zhenguojian-1.0.79+2207-arm64-v8a.apk",
-    "size": 35980894,
-    "sha256": "7baa11e776a913d92f9764bf92bcd3cca01785626d39de328db6a73b8339cb80",
-    "notes": "红果抗改版增强：无本机可播档位时按 codec_type 协商重取；single 请求体失败自动回退扁平体；播放失败文案改为先给可操作建议再列技术细节。"
+    "name": "zhenguojian-1.0.82+2210-arm64-v8a.apk",
+    "size": 36008430,
+    "sha256": "06262b61afad1ed0519ceba78bc2cbec1803c08c4b8559b236b0b8760fb58413",
+    "notes": "1.0.82 正式版：内容同 Windows 版。"
   },
   "windows": {
     "version": "1.0.82",
@@ -26,20 +27,5 @@
     "size": 69093013,
     "sha256": "c81c98e89b7418a2744fcf57ee2030da446736ba7a97b0d89919d414fe63182a",
     "notes": "1.0.82 正式版：红果1080p择优、真档位、速果接入、电视端修复、测试全绿。"
-  },
-  "beta": {
-    "android": {
-      "version": "1.0.82",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.82/guoyuan-android-beta.apk",
-      "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.82/guoyuan-android-beta.apk",
-        "https://update.kshao.com/releases/guoyuan-android-beta.apk",
-        "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
-      ],
-      "name": "guoyuan-android-beta.apk",
-      "size": 36008430,
-      "sha256": "06262b61afad1ed0519ceba78bc2cbec1803c08c4b8559b236b0b8760fb58413",
-      "notes": "测试全绿220；封面异常兜底、刷新失败提示；电视端补回更多菜单与站源切换、点卡片进详情。"
-    }
   }
 }
