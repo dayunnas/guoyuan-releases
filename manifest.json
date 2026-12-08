@@ -41,17 +41,17 @@
       "notes": "皮果/熟果/牛果从前端彻底隐藏；红果跨通道择优+画像池预热；剧果等源真档位；新增速果；帝果与黄果视频复活。"
     },
     "android": {
-      "version": "1.0.80",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.80/guoyuan-android-beta.apk",
+      "version": "1.0.81",
+      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.81/guoyuan-android-beta.apk",
       "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.80/guoyuan-android-beta.apk",
+        "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.81/guoyuan-android-beta.apk",
         "https://update.kshao.com/releases/guoyuan-android-beta.apk",
         "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
       ],
       "name": "guoyuan-android-beta.apk",
-      "size": 36008398,
-      "sha256": "200ee151fc6cface2a66f95d39426208f719ba1b6adf4bff5634fb8699a555b0",
-      "notes": "红果跨通道择优/画像池预热、剧果等源真档位、新增速果、帝果与黄果视频复活、黄豆补详情；牛果与熟果下线。"
+      "size": 36007462,
+      "sha256": "394a1ff6c7b3edfcc4f98f31013fa5fc0a5171084c0905a5cc1ef951a31b39f0",
+      "notes": "皮果/熟果/牛果从前端彻底隐藏；红果跨通道择优+画像池预热；剧果等源真档位；新增速果；帝果与黄果视频复活。"
     }
   }
 }
