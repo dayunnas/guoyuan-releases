@@ -41,17 +41,17 @@
       "notes": "测试全绿220；封面异常兜底、刷新失败提示；电视端补回更多菜单与站源切换、点卡片进详情。"
     },
     "android": {
-      "version": "1.0.81",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.81/guoyuan-android-beta.apk",
+      "version": "1.0.82",
+      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.82/guoyuan-android-beta.apk",
       "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.81/guoyuan-android-beta.apk",
+        "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.82/guoyuan-android-beta.apk",
         "https://update.kshao.com/releases/guoyuan-android-beta.apk",
         "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
       ],
       "name": "guoyuan-android-beta.apk",
-      "size": 36007462,
-      "sha256": "394a1ff6c7b3edfcc4f98f31013fa5fc0a5171084c0905a5cc1ef951a31b39f0",
-      "notes": "皮果/熟果/牛果从前端彻底隐藏；红果跨通道择优+画像池预热；剧果等源真档位；新增速果；帝果与黄果视频复活。"
+      "size": 36008430,
+      "sha256": "06262b61afad1ed0519ceba78bc2cbec1803c08c4b8559b236b0b8760fb58413",
+      "notes": "测试全绿220；封面异常兜底、刷新失败提示；电视端补回更多菜单与站源切换、点卡片进详情。"
     }
   }
 }
