@@ -15,31 +15,19 @@
     "notes": "红果抗改版增强：无本机可播档位时按 codec_type 协商重取；single 请求体失败自动回退扁平体；播放失败文案改为先给可操作建议再列技术细节。"
   },
   "windows": {
-    "version": "1.0.79",
-    "url": "https://update.kshao.com/releases/guoyuan-windows.exe",
+    "version": "1.0.82",
+    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.82/guoyuan-windows.exe",
     "urls": [
+      "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.82/guoyuan-windows.exe",
       "https://update.kshao.com/releases/guoyuan-windows.exe",
       "https://update.851224.xyz:8443/releases/guoyuan-windows.exe"
     ],
-    "name": "大王果园-1.0.79-windows-x64-setup.exe",
-    "size": 69093062,
-    "sha256": "d1945ae302175c5a6efffc9cc8ced7d9439ca88fccec597d54d4a960cfc9a9d6",
-    "notes": "红果抗改版增强：无本机可播档位时按 codec_type 协商重取；single 请求体失败自动回退扁平体；播放失败文案改为先给可操作建议再列技术细节。"
+    "name": "大王果园-1.0.82-windows-x64-setup.exe",
+    "size": 69093013,
+    "sha256": "c81c98e89b7418a2744fcf57ee2030da446736ba7a97b0d89919d414fe63182a",
+    "notes": "1.0.82 正式版：红果1080p择优、真档位、速果接入、电视端修复、测试全绿。"
   },
   "beta": {
-    "windows": {
-      "version": "1.0.82",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.82/guoyuan-windows-beta.exe",
-      "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.82/guoyuan-windows-beta.exe",
-        "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
-        "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
-      ],
-      "name": "guoyuan-windows-beta.exe",
-      "size": 69093013,
-      "sha256": "c81c98e89b7418a2744fcf57ee2030da446736ba7a97b0d89919d414fe63182a",
-      "notes": "测试全绿220；封面异常兜底、刷新失败提示；电视端补回更多菜单与站源切换、点卡片进详情。"
-    },
     "android": {
       "version": "1.0.82",
       "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.82/guoyuan-android-beta.apk",
