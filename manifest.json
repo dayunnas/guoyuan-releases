@@ -28,17 +28,17 @@
   },
   "beta": {
     "windows": {
-      "version": "1.0.80",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.80/guoyuan-windows-beta.exe",
+      "version": "1.0.81",
+      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.81/guoyuan-windows-beta.exe",
       "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.80/guoyuan-windows-beta.exe",
+        "https://github.com/dayunnas/guoyuan-releases/releases/download/v1.0.81/guoyuan-windows-beta.exe",
         "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
         "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
       ],
       "name": "guoyuan-windows-beta.exe",
-      "size": 69107192,
-      "sha256": "47e9db9ebc69542ac4eefef67e6895ad45b57d6df95bcc18600e50bd9049e62e",
-      "notes": "红果跨通道择优/画像池预热、剧果等源真档位、新增速果、帝果与黄果视频复活、黄豆补详情；牛果与熟果下线。"
+      "size": 69112545,
+      "sha256": "19b6c59d02eca07c32ec349c2a404f59f44f7ea187205153567769c819fac7e6",
+      "notes": "皮果/熟果/牛果从前端彻底隐藏；红果跨通道择优+画像池预热；剧果等源真档位；新增速果；帝果与黄果视频复活。"
     },
     "android": {
       "version": "1.0.80",
