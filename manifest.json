@@ -1,19 +1,19 @@
 {
-  "version": "1.0.82",
+  "version": "1.0.87",
   "build": 4207,
   "notes": "红果抗改版增强：无本机可播档位时按 codec_type 协商重取；single 请求体失败自动回退扁平体；播放失败文案改为先给可操作建议再列技术细节。",
   "android": {
-    "version": "1.0.82",
-    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.82/guoyuan-android.apk",
+    "version": "1.0.87",
+    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.87/guoyuan-android.apk",
     "urls": [
-      "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.82/guoyuan-android.apk",
+      "https://github.com/dayunnas/guoyuan-releases/releases/download/android-v1.0.87/guoyuan-android.apk",
       "https://update.kshao.com/releases/guoyuan-android.apk",
       "https://update.851224.xyz:8443/releases/guoyuan-android.apk"
     ],
-    "name": "zhenguojian-1.0.82+2210-arm64-v8a.apk",
-    "size": 36008430,
-    "sha256": "06262b61afad1ed0519ceba78bc2cbec1803c08c4b8559b236b0b8760fb58413",
-    "notes": "1.0.82 正式版：内容同 Windows 版。"
+    "name": "zhenguojian-1.0.87+2215-arm64-v8a.apk",
+    "size": 36043742,
+    "sha256": "c300806ca4fc3ba24e4d51abedd1cbbf92a367142873bb54a7a03f6aeb435dff",
+    "notes": "1.0.87 正式版：红果仅返回 ByteVC2 的剧集可正常播放。本机把 bvc2 改写为标准 VVC 后，手机端转成 H.264 再播放（真果鉴全站源）。"
   },
   "windows": {
     "version": "1.0.82",
@@ -29,19 +29,6 @@
     "notes": "1.0.82 正式版：红果1080p择优、真档位、速果接入、电视端修复、测试全绿。"
   },
   "beta": {
-    "android": {
-      "version": "1.0.86",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.86/guoyuan-android.apk",
-      "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.86/guoyuan-android.apk",
-        "https://update.kshao.com/releases/guoyuan-android-beta.apk",
-        "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
-      ],
-      "name": "guoyuan-android-beta.apk",
-      "size": 36043738,
-      "sha256": "f45c010f56c0a25515d22deacdc649ff96c5cdac7476b9c4279e624cdfccc167",
-      "notes": "1.0.86 beta：红果仅返回 ByteVC2 的剧集，本机把 bvc2 改写为标准 vvc1 后用 FFmpeg 转成 H.264 再播放（真果鉴全站源）。"
-    },
     "windows": {
       "version": "1.0.86",
       "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-beta-v1.0.86/guoyuan-windows.exe",
