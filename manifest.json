@@ -30,17 +30,17 @@
   },
   "beta": {
     "android": {
-      "version": "1.0.83",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.83/guoyuan-android.apk",
+      "version": "1.0.84",
+      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.84/guoyuan-android.apk",
       "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.83/guoyuan-android.apk",
+        "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.84/guoyuan-android.apk",
         "https://update.kshao.com/releases/guoyuan-android-beta.apk",
         "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
       ],
       "name": "guoyuan-android-beta.apk",
-      "size": 36013842,
-      "sha256": "7409166c6c9ff6c74e1b6ff0c54c14bb4c1fef8f1d68b8689ce128e12f14b98a",
-      "notes": "1.0.83 beta：修复红果未注册设备误入池、网关拒收后未切走同一设备、以及仅播放未刷新剧库时身份未落盘导致重启回退空正文的问题。"
+      "size": 36018834,
+      "sha256": "5e7bda2461753251fa880dcf5ac9677edaa2f2d119d7cf542e5b8b576e7c763f",
+      "notes": "1.0.84 beta：修复红果全 ByteVC2 剧集无法播放问题（自动经 fallback_api 协商 H.265/HEVC 档位并支持 key_seed 地址解密）。"
     },
     "windows": {
       "version": "1.0.83",
