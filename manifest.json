@@ -30,17 +30,17 @@
   },
   "beta": {
     "android": {
-      "version": "1.0.84",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.84/guoyuan-android.apk",
+      "version": "1.0.85",
+      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.85/guoyuan-android.apk",
       "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.84/guoyuan-android.apk",
+        "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.85/guoyuan-android.apk",
         "https://update.kshao.com/releases/guoyuan-android-beta.apk",
         "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
       ],
       "name": "guoyuan-android-beta.apk",
-      "size": 36018834,
-      "sha256": "5e7bda2461753251fa880dcf5ac9677edaa2f2d119d7cf542e5b8b576e7c763f",
-      "notes": "1.0.84 beta：修复红果全 ByteVC2 剧集无法播放问题（自动经 fallback_api 协商 H.265/HEVC 档位并支持 key_seed 地址解密）。"
+      "size": 36020422,
+      "sha256": "923cfff92085e51be01d24776f6c124041e7e65d937931ee8e686967d19034cf",
+      "notes": "1.0.85 beta：红果全 ByteVC2 剧集在 video_tab 与 fallback_api 均被 force_fids 锁定时，自动回退 v5 video_model 恢复 H.264/ByteVC1 720p 播放（真果鉴全站源）。"
     },
     "windows": {
       "version": "1.0.84",
