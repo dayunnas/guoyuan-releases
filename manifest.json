@@ -41,6 +41,19 @@
       "size": 36013842,
       "sha256": "7409166c6c9ff6c74e1b6ff0c54c14bb4c1fef8f1d68b8689ce128e12f14b98a",
       "notes": "1.0.83 beta：修复红果未注册设备误入池、网关拒收后未切走同一设备、以及仅播放未刷新剧库时身份未落盘导致重启回退空正文的问题。"
+    },
+    "windows": {
+      "version": "1.0.83",
+      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-beta-v1.0.83/guoyuan-windows.exe",
+      "urls": [
+        "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-beta-v1.0.83/guoyuan-windows.exe",
+        "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
+        "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
+      ],
+      "name": "guoyuan-windows-beta.exe",
+      "size": 69113518,
+      "sha256": "9dcab1a6cadd8b8dc1ada8203a58b3bda94fd77dcb8e48499b2257abcf74fe01",
+      "notes": "1.0.83 beta：内容同 Android 版（真果鉴全站源）。"
     }
   }
 }
