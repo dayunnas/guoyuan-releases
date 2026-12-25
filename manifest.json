@@ -16,31 +16,16 @@
     "notes": "1.0.87 正式版：红果仅返回 ByteVC2 的剧集可正常播放。本机把 bvc2 改写为标准 VVC 后，手机端转成 H.264 再播放（真果鉴全站源）。"
   },
   "windows": {
-    "version": "1.0.82",
-    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.82/guoyuan-windows.exe",
+    "version": "1.0.87",
+    "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.87/guoyuan-windows.exe",
     "urls": [
-      "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.82/guoyuan-windows.exe",
+      "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-v1.0.87/guoyuan-windows.exe",
       "https://update.kshao.com/releases/guoyuan-windows.exe",
       "https://update.851224.xyz:8443/releases/guoyuan-windows.exe"
     ],
-    "name": "大王果园-1.0.82-windows-x64-setup.exe",
-    "size": 69093013,
-    "sha256": "c81c98e89b7418a2744fcf57ee2030da446736ba7a97b0d89919d414fe63182a",
-    "notes": "1.0.82 正式版：红果1080p择优、真档位、速果接入、电视端修复、测试全绿。"
-  },
-  "beta": {
-    "windows": {
-      "version": "1.0.86",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-beta-v1.0.86/guoyuan-windows.exe",
-      "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/windows-beta-v1.0.86/guoyuan-windows.exe",
-        "https://update.kshao.com/releases/guoyuan-windows-beta.exe",
-        "https://update.851224.xyz:8443/releases/guoyuan-windows-beta.exe"
-      ],
-      "name": "guoyuan-windows-beta.exe",
-      "size": 69125481,
-      "sha256": "7d7ac7b2e94b43ed75aef49d57be46751df6b0c5f65458dbfc51944919280f40",
-      "notes": "1.0.86 beta：红果仅返回 ByteVC2 的剧集，本机把 bvc2 改写为标准 vvc1 后直接软解播放（真果鉴全站源）。"
-    }
+    "name": "大王果园-1.0.87-windows-x64-setup.exe",
+    "size": 69138222,
+    "sha256": "aba372684e78e22a0676f09c2baf314f4ccf02738d8d950306d1eee7978df142",
+    "notes": "1.0.87 正式版：红果仅返回 ByteVC2 的剧集，本机改写为标准 VVC 后直接软解播放（真果鉴全站源）。"
   }
 }
