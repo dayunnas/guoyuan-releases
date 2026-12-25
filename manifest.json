@@ -30,17 +30,17 @@
   },
   "beta": {
     "android": {
-      "version": "1.0.85",
-      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.85/guoyuan-android.apk",
+      "version": "1.0.86",
+      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.86/guoyuan-android.apk",
       "urls": [
-        "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.85/guoyuan-android.apk",
+        "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.86/guoyuan-android.apk",
         "https://update.kshao.com/releases/guoyuan-android-beta.apk",
         "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
       ],
       "name": "guoyuan-android-beta.apk",
-      "size": 36020422,
-      "sha256": "923cfff92085e51be01d24776f6c124041e7e65d937931ee8e686967d19034cf",
-      "notes": "1.0.85 beta：红果全 ByteVC2 剧集在 video_tab 与 fallback_api 均被 force_fids 锁定时，自动回退 v5 video_model 恢复 H.264/ByteVC1 720p 播放（真果鉴全站源）。"
+      "size": 36043738,
+      "sha256": "f45c010f56c0a25515d22deacdc649ff96c5cdac7476b9c4279e624cdfccc167",
+      "notes": "1.0.86 beta：红果仅返回 ByteVC2 的剧集，本机把 bvc2 改写为标准 vvc1 后用 FFmpeg 转成 H.264 再播放（真果鉴全站源）。"
     },
     "windows": {
       "version": "1.0.85",
