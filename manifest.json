@@ -27,5 +27,20 @@
     "size": 69093013,
     "sha256": "c81c98e89b7418a2744fcf57ee2030da446736ba7a97b0d89919d414fe63182a",
     "notes": "1.0.82 正式版：红果1080p择优、真档位、速果接入、电视端修复、测试全绿。"
+  },
+  "beta": {
+    "android": {
+      "version": "1.0.83",
+      "url": "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.83/guoyuan-android.apk",
+      "urls": [
+        "https://github.com/dayunnas/guoyuan-releases/releases/download/android-beta-v1.0.83/guoyuan-android.apk",
+        "https://update.kshao.com/releases/guoyuan-android-beta.apk",
+        "https://update.851224.xyz:8443/releases/guoyuan-android-beta.apk"
+      ],
+      "name": "guoyuan-android-beta.apk",
+      "size": 36013842,
+      "sha256": "7409166c6c9ff6c74e1b6ff0c54c14bb4c1fef8f1d68b8689ce128e12f14b98a",
+      "notes": "1.0.83 beta：修复红果未注册设备误入池、网关拒收后未切走同一设备、以及仅播放未刷新剧库时身份未落盘导致重启回退空正文的问题。"
+    }
   }
 }
